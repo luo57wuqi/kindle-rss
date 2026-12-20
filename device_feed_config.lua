@@ -54,6 +54,6 @@ return {--do NOT change this line
 -- { "https://github.com/koreader/koreader/releases.atom", limit = 3, download_full_article=false, include_images=false, enable_filter=true, filter_element = "div.release-main-section", block_element = ""},
 -- { "https://ourworldindata.org/atom.xml", limit = 5 , download_full_article=true, include_images=true, enable_filter=false, filter_element = "", block_element = ""},
  { "https://plink.anyfeeder.com/weixin/lifeweek", limit = 5, download_full_article=false, include_images=true, enable_filter=false, filter_element = "", block_element = ""},
- { "https://luo57wuqi.github.io/kindle-rss/bbwc.xml", limit = 10, download_full_article=false, include_images=true, enable_filter=false, filter_element = "", block_element = ""},
+ { "https://luo57wuqi.github.io/kindle-rss/bbwc.xml", limit = 20, download_full_article=false, include_images=true, enable_filter=false, filter_element = "", block_element = ""},
 
 }--do NOT change this line
